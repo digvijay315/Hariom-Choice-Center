@@ -82,6 +82,21 @@ export const HERO_TRADES = [
       { name: "सभी कंपनी का सिम उपलब्ध व रिचार्ज", tag: "Airtel / Jio / Vi" },
     ],
   },
+  {
+    id: "it-services",
+    tab: "💻 IT व सॉफ्टवेयर",
+    title: "वेबसाइट, कस्टम सॉफ्टवेयर, मोबाइल ऐप व डिजिटल मार्केटिंग",
+    desc: "व्यापार, स्कूल, क्लिनिक या संस्थान के लिए आधुनिक वेबसाइट, कस्टम बिलिंग/ERP सॉफ्टवेयर, Android/iOS मोबाइल ऐप और डिजिटल मार्केटिंग सेवाएँ।",
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&auto=format&fit=crop&q=80",
+    badge: "IT & सॉफ्टवेयर सॉल्यूशंस",
+    metric: "Web • App • Software",
+    tagline: "डिजिटल ग्रोथ व बिज़नेस ऑटोमेशन",
+    items: [
+      { name: "बिज़नेस व ई-कॉमर्स वेबसाइट डेवलपमेंट", tag: "Website" },
+      { name: "कस्टम सॉफ्टवेयर, बिलिंग व CRM/ERP सिस्टम", tag: "Custom Software" },
+      { name: "मोबाइल ऐप (Android/iOS) व डिजिटल मार्केटिंग", tag: "App & Marketing" },
+    ],
+  },
 ];
 
 export const HERO_BACKGROUNDS = [
@@ -89,6 +104,7 @@ export const HERO_BACKGROUNDS = [
   { src: "https://images.unsplash.com/photo-1556740758-90de374c12ad?w=1200&auto=format&fit=crop&q=80", label: "SBI बैंकिंग व जमा-निकासी" },
   { src: "https://images.unsplash.com/photo-1606711387932-5ba25bbad5e6?w=1200&auto=format&fit=crop&q=80", label: "किसान व भूमि अभिलेख सेवाएँ" },
   { src: "https://images.unsplash.com/photo-1773386710623-7ee2af9f58c0?w=1200&auto=format&fit=crop&q=80", label: "ट्रेन टिकट व ऑनलाइन पोर्टल" },
+  { src: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80", label: "वेबसाइट, सॉफ्टवेयर व IT सेवाएँ" },
 ];
 
 export const SERVICE_CATEGORIES = [
@@ -155,13 +171,29 @@ export const SERVICE_CATEGORIES = [
       { name: "अन्य सभी प्रकार के ऑनलाइन फॉर्म एवं कार्य", docs: "कॉलेज फॉर्म, नौकरी फॉर्म, बिजली बिल, पैन-आधार लिंक" },
     ],
   },
+  {
+    id: "it-services",
+    badge: "💻 IT व सॉफ्टवेयर सेवाएँ",
+    title: "वेबसाइट, कस्टम सॉफ्टवेयर, मोबाइल ऐप व डिजिटल मार्केटिंग",
+    subtitle: "दुकान, व्यापार, स्कूल, कोचिंग, क्लिनिक और संस्थानों के लिए आधुनिक IT और डिजिटल ग्रोथ सेवाएँ।",
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&auto=format&fit=crop&q=80",
+    color: "indigo",
+    services: [
+      { name: "वेबसाइट डिज़ाइन व डेवलपमेंट (Business, School, Portfolio & E-Commerce)", docs: "बिज़नेस नाम, लोगो, सेवा विवरण व संपर्क जानकारी" },
+      { name: "कस्टम सॉफ्टवेयर डेवलपमेंट (Billing, Inventory, School/Clinic ERP, CRM)", docs: "व्यापार की आवश्यकता, कार्यप्रणाली व डेमो परामर्श" },
+      { name: "मोबाइल ऐप डेवलपमेंट (Android & iOS Mobile Apps)", docs: "ऐप आइडिया, मुख्य फीचर्स सूची व ब्रांडिंग" },
+      { name: "डिजिटल मार्केटिंग (SEO, Google Business Profile, Meta & Google Ads)", docs: "बिज़नेस प्रोफाइल, फोटो/वीडियो व टारगेट क्षेत्र" },
+      { name: "डोमेन, होस्टिंग, बिज़नेस ईमेल व WhatsApp ऑटोमेशन / API", docs: "ब्रांड नाम, डोमेन पसंद व बिज़नेस WhatsApp नंबर" },
+      { name: "ग्राफिक डिज़ाइन, लोगो, पोस्टर व कंप्यूटर IT सपोर्ट", docs: "दुकान/संस्थान का नाम व डिज़ाइन आवश्यकता" },
+    ],
+  },
 ];
 
 export const STATS = [
   { value: "10,000+", label: "संतुष्ट ग्रामवासी व ग्राहक" },
-  { value: "50+", label: "बैंकिंग व ऑनलाइन सेवाएँ" },
+  { value: "60+", label: "बैंकिंग, ऑनलाइन व IT सेवाएँ" },
   { value: "SBI", label: "अधिकृत कियोस्क मंगला" },
-  { value: "5 Min", label: "तुरंत पासपोर्ट फोटो व प्रिंट" },
+  { value: "360°", label: "वेब, ऐप, सॉफ्टवेयर व मार्केटिंग" },
 ];
 
 export const FAQS = [
@@ -176,6 +208,10 @@ export const FAQS = [
   {
     q: "क्या जमीन का B-1, P-2, नक्शा, खसरा और एग्रीस्टेक पंजीयन यहाँ होता है?",
     a: "जी हाँ, हमारे केंद्र पर एग्रीस्टेक पंजीयन, पीएम किसान सम्मान निधि e-KYC और डिजिटल हस्ताक्षरित B-1, P-2, नक्शा व खसरा की नकल तुरंत निकाल कर दी जाती है।",
+  },
+  {
+    q: "क्या यहाँ वेबसाइट, कस्टम सॉफ्टवेयर, मोबाइल ऐप और डिजिटल मार्केटिंग की IT सेवाएँ भी मिलती हैं?",
+    a: "जी हाँ! हम दुकानों, स्कूलों, अस्पतालों और व्यवसायों के लिए रिस्पॉन्सिव वेबसाइट, कस्टम बिलिंग/ERP सॉफ्टवेयर, Android/iOS मोबाइल ऐप, Google Business सेटअप और डिजिटल मार्केटिंग (SEO व Ads) सेवाएँ भी प्रदान करते हैं।",
   },
   {
     q: "दुकान का पूरा पता और संपर्क समय क्या है?",

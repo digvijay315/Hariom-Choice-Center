@@ -61,7 +61,7 @@ export default function Header() {
 
       {/* Main Nav */}
       <div className="container-x flex h-16 items-center justify-between gap-3">
-        <Link to="/" className="shrink-0">
+        <Link to="/" className="min-w-0">
           <Logo size="md" />
         </Link>
 
@@ -75,7 +75,7 @@ export default function Header() {
         </nav>
 
         {/* Right Actions */}
-        <div className="flex items-center gap-2.5">
+        <div className="flex shrink-0 items-center gap-2.5">
           <ThemeToggle />
 
           <a

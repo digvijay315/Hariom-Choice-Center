@@ -155,6 +155,8 @@ export default function Contact() {
                       <option>जाति / निवास / आय / विवाह / जन्म-मृत्यु प्रमाण पत्र</option>
                       <option>एग्रीस्टेक / बी-1, पी-2, नक्शा, खसरा / पीएम किसान</option>
                       <option>पासपोर्ट फोटो / ट्रेन टिकट / मोबाइल रिचार्ज / नया सिम</option>
+                      <option>वेबसाइट डिज़ाइन / कस्टम सॉफ्टवेयर / मोबाइल ऐप (IT Services)</option>
+                      <option>डिजिटल मार्केटिंग / SEO / सोशल मीडिया / ग्राफिक डिज़ाइन</option>
                       <option>अन्य ऑनलाइन कार्य</option>
                     </select>
                   </div>

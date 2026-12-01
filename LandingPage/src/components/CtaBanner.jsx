@@ -18,7 +18,7 @@ export default function CtaBanner() {
               </span>
 
               <h2 className="mt-5 font-heading text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
-                किसी भी बैंकिंग या ऑनलाइन कार्य के लिए{" "}
+                किसी भी बैंकिंग, ऑनलाइन या IT कार्य के लिए{" "}
                 <span className="bg-gradient-to-r from-white via-emerald-100 to-amber-200 bg-clip-text text-transparent">
                   आज ही पधारें!
                 </span>

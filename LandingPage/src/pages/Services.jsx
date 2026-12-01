@@ -27,7 +27,7 @@ export default function Services() {
       <PageHeader
         badge="📋 संपूर्ण डिजिटल सेवा सूची"
         title="हरिओम चॉइस सेंटर की सभी सेवाएँ"
-        subtitle="सभी बैंकिंग, सरकारी दस्तावेज, किसान/भूमि रिकॉर्ड व ऑनलाइन सेवाओं की सूची एवं आवश्यक दस्तावेज़।"
+        subtitle="सभी बैंकिंग, सरकारी दस्तावेज, किसान/भूमि रिकॉर्ड, ऑनलाइन सेवाओं एवं IT (वेबसाइट, सॉफ्टवेयर, ऐप, डिजिटल मार्केटिंग) की संपूर्ण सूची।"
       />
 
       <section className="section">
@@ -40,7 +40,7 @@ export default function Services() {
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="सेवा खोजें (जैसे: राशन कार्ड, पैन कार्ड, खसरा, SBI, टिकट, आयुष्मान)..."
+                placeholder="सेवा खोजें (जैसे: राशन कार्ड, पैन कार्ड, SBI, वेबसाइट, सॉफ्टवेयर, ऐप, मार्केटिंग)..."
                 className="input pl-10"
               />
             </div>

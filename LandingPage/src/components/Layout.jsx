@@ -5,7 +5,7 @@ import ScrollToTop from "./ScrollToTop.jsx";
 
 export default function Layout() {
   return (
-    <div className="min-h-screen flex flex-col bg-[#f8fafc] dark:bg-[#030712]">
+    <div className="min-h-screen flex flex-col overflow-x-clip bg-[#f8fafc] dark:bg-[#030712]">
       <ScrollToTop />
       <Header />
       <main className="flex-1">

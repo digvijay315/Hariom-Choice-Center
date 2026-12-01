@@ -22,6 +22,7 @@ import {
   FileText,
   Sprout,
   Camera,
+  Code2,
   ChevronDown,
   ChevronUp,
   Clock,
@@ -58,6 +59,8 @@ export default function Home() {
         return <FileText className="h-6 w-6 text-purple-500" />;
       case "farmer-land":
         return <Sprout className="h-6 w-6 text-amber-500" />;
+      case "it-services":
+        return <Code2 className="h-6 w-6 text-indigo-500" />;
       default:
         return <Camera className="h-6 w-6 text-blue-500" />;
     }
@@ -88,28 +91,28 @@ export default function Home() {
           <div className="pointer-events-none absolute -bottom-24 -right-24 h-96 w-96 rounded-full bg-electric-500/20 blur-[120px]" />
         </div>
 
-        <div className="container-x relative z-10 grid gap-12 lg:grid-cols-12 items-center">
+        <div className="container-x relative z-10 grid grid-cols-1 gap-10 sm:gap-12 lg:grid-cols-12 items-center">
           {/* Left Content */}
-          <div className="lg:col-span-6 space-y-6 text-white">
-            <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/15 px-4 py-1.5 text-xs font-bold text-emerald-300 backdrop-blur-md">
-              <Sparkles className="h-3.5 w-3.5 text-amber-300" />
-              <span>🌟 {SHOP.name} • {SHOP.subName}</span>
+          <div className="min-w-0 w-full lg:col-span-6 space-y-6 text-white">
+            <div className="inline-flex max-w-full flex-wrap items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/15 px-3.5 py-1.5 text-xs font-bold text-emerald-300 backdrop-blur-md">
+              <Sparkles className="h-3.5 w-3.5 shrink-0 text-amber-300" />
+              <span className="break-words">🌟 {SHOP.name} • {SHOP.subName}</span>
             </div>
 
             <h1 className="font-heading text-3xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.15] text-white">
               बैंकिंग, सरकारी कार्ड एवं{" "}
               <span className="bg-gradient-to-r from-emerald-300 via-teal-200 to-amber-300 bg-clip-text text-transparent">
-                सभी ऑनलाइन कार्य
+                ऑनलाइन व IT सेवाएँ
               </span>{" "}
               एक ही जगह!
             </h1>
 
             <p className="text-sm sm:text-base text-slate-200 max-w-xl leading-relaxed">
-              भारतीय स्टेट बैंक (SBI) खाता व जमा-निकासी, जीवन ज्योति/सुरक्षा बीमा, राशन कार्ड, पैन, आधार, आयुष्मान, ई-श्रम, एग्रीस्टेक, बी-1/पी-2/खसरा, ट्रेन टिकट और तत्काल पासपोर्ट फोटो की विश्वसनीय सुविधा।
+              भारतीय स्टेट बैंक (SBI) खाता व जमा-निकासी, जीवन ज्योति/सुरक्षा बीमा, राशन कार्ड, पैन, आधार, आयुष्मान, ई-श्रम, एग्रीस्टेक, बी-1/पी-2/खसरा, ट्रेन टिकट, फोटो के साथ वेबसाइट, कस्टम सॉफ्टवेयर, मोबाइल ऐप व डिजिटल मार्केटिंग की विश्वसनीय सुविधा।
             </p>
 
             {/* Owner & Location Badge */}
-            <div className="flex items-center gap-3.5 rounded-2xl border border-white/15 bg-white/10 p-3.5 backdrop-blur-md max-w-xl">
+            <div className="flex items-center gap-3.5 rounded-2xl border border-white/15 bg-white/10 p-3.5 backdrop-blur-md w-full max-w-xl">
               <img
                 src={SHOP.ownerImage}
                 alt={SHOP.owner}
@@ -117,12 +120,13 @@ export default function Home() {
               />
               <div className="min-w-0 flex-1 text-xs">
                 <p className="font-bold text-white text-sm">{SHOP.owner} (संचालक)</p>
-                <p className="text-emerald-200 flex items-center gap-1 mt-0.5">
+                <p className="text-emerald-200 flex items-center gap-1 mt-0.5 min-w-0">
                   <MapPin className="h-3.5 w-3.5 shrink-0" />
                   <span className="truncate">{SHOP.address}</span>
                 </p>
-                <p className="text-slate-300 mt-0.5 flex items-center gap-1">
-                  <Clock className="h-3 w-3 shrink-0" /> {SHOP.timings}
+                <p className="text-slate-300 mt-0.5 flex items-center gap-1 min-w-0">
+                  <Clock className="h-3 w-3 shrink-0" />
+                  <span className="truncate">{SHOP.timings}</span>
                 </p>
               </div>
             </div>
@@ -160,7 +164,7 @@ export default function Home() {
           </div>
 
           {/* Right Interactive 3D Showcase Card */}
-          <div className="lg:col-span-6 perspective-stage">
+          <div className="min-w-0 w-full lg:col-span-6 perspective-stage">
             {/* Switch Tabs */}
             <div className="flex flex-wrap gap-1.5 mb-3">
               {HERO_TRADES.map((t, idx) => (
@@ -182,7 +186,7 @@ export default function Home() {
               ))}
             </div>
 
-            <div className="card-3d-tilt rounded-3xl border border-white/20 bg-white/95 dark:bg-slate-900/95 p-5 shadow-2xl space-y-4">
+            <div className="card-3d-tilt rounded-3xl border border-white/20 bg-white/95 dark:bg-slate-900/95 p-4 sm:p-5 shadow-2xl space-y-4">
               <div className="relative h-56 sm:h-64 rounded-2xl overflow-hidden">
                 <img
                   src={currentTrade.image}
@@ -190,7 +194,7 @@ export default function Home() {
                   className="h-full w-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent" />
-                <div className="absolute top-3 left-3 flex items-center gap-2">
+                <div className="absolute top-3 left-3 right-3 flex flex-wrap items-center gap-2">
                   <span className="px-3 py-1 rounded-full bg-emerald-500 text-white text-[11px] font-bold shadow">
                     {currentTrade.badge}
                   </span>
@@ -212,11 +216,11 @@ export default function Home() {
                 {currentTrade.items.map((item) => (
                   <div
                     key={item.name}
-                    className="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-white/[0.04] border border-slate-200/70 dark:border-white/10 text-xs"
+                    className="flex items-center justify-between gap-2 px-3 sm:px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-white/[0.04] border border-slate-200/70 dark:border-white/10 text-xs"
                   >
-                    <span className="font-bold text-slate-800 dark:text-slate-200 flex items-center gap-2">
+                    <span className="min-w-0 font-bold text-slate-800 dark:text-slate-200 flex items-center gap-2">
                       <CheckCircle2 className="h-4 w-4 text-emerald-500 shrink-0" />
-                      <span>{item.name}</span>
+                      <span className="break-words">{item.name}</span>
                     </span>
                     <span className="px-2 py-0.5 rounded-lg bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 font-bold text-[10.5px] shrink-0">
                       {item.tag}
@@ -254,20 +258,27 @@ export default function Home() {
                 <ShieldCheck className="h-3.5 w-3.5" /> हमारी प्रमुख सेवाएँ
               </span>
               <h2 className="font-heading text-3xl sm:text-4xl font-extrabold">
-                ग्राम मंगला का संपूर्ण <span className="text-gradient">डिजिटल एवं बैंकिंग सेवा केंद्र</span>
+                ग्राम मंगला का संपूर्ण <span className="text-gradient">डिजिटल, बैंकिंग एवं IT सेवा केंद्र</span>
               </h2>
               <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400">
-                बैंक खाते से लेकर राशन कार्ड, किसान पंजीयन, प्रमाण पत्र, फोटो और ट्रेन टिकट तक—हर ऑनलाइन सुविधा तुरंत उपलब्ध।
+                बैंक खाते, राशन कार्ड, किसान पंजीयन व प्रमाण पत्र से लेकर वेबसाइट, कस्टम सॉफ्टवेयर, मोबाइल ऐप और डिजिटल मार्केटिंग तक—हर सेवा उपलब्ध।
               </p>
             </div>
           </Reveal>
 
-          <div className="grid gap-6 md:grid-cols-2">
-            {SERVICE_CATEGORIES.map((cat, idx) => (
-              <Reveal key={cat.id} delay={idx * 80}>
-                <div className="glass-card glass-card-hover h-full flex flex-col justify-between space-y-5">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            {SERVICE_CATEGORIES.map((cat, idx) => {
+              const isFeaturedWide =
+                SERVICE_CATEGORIES.length % 2 === 1 && idx === SERVICE_CATEGORIES.length - 1;
+              return (
+              <Reveal
+                key={cat.id}
+                delay={idx * 80}
+                className={isFeaturedWide ? "md:col-span-2" : ""}
+              >
+                <div className="glass-card glass-card-hover h-full flex flex-col justify-between space-y-5 p-4 sm:p-6">
                   <div className="space-y-4">
-                    <div className="image-zoom-container h-48">
+                    <div className={`image-zoom-container ${isFeaturedWide ? "h-48 md:h-56" : "h-48"}`}>
                       <img
                         src={cat.image}
                         alt={cat.title}
@@ -283,7 +294,7 @@ export default function Home() {
                       <div className="p-2.5 rounded-xl bg-slate-100 dark:bg-white/5 shrink-0">
                         {getCategoryIcon(cat.id)}
                       </div>
-                      <div>
+                      <div className="min-w-0">
                         <h3 className="font-heading text-lg font-extrabold text-slate-900 dark:text-white">
                           {cat.title}
                         </h3>
@@ -291,7 +302,7 @@ export default function Home() {
                       </div>
                     </div>
 
-                    <ul className="space-y-2 pt-1">
+                    <ul className={`pt-1 ${isFeaturedWide ? "grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2" : "space-y-2"}`}>
                       {cat.services.map((srv) => (
                         <li
                           key={srv.name}
@@ -304,7 +315,7 @@ export default function Home() {
                     </ul>
                   </div>
 
-                  <div className="pt-3 border-t border-slate-200/70 dark:border-white/10 flex items-center justify-between">
+                  <div className="pt-3 border-t border-slate-200/70 dark:border-white/10 flex flex-wrap items-center justify-between gap-2">
                     <Link
                       to="/services"
                       className="text-xs font-bold text-brand-600 dark:text-emerald-400 hover:underline flex items-center gap-1"
@@ -326,7 +337,8 @@ export default function Home() {
                   </div>
                 </div>
               </Reveal>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

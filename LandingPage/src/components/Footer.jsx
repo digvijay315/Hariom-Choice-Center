@@ -9,9 +9,9 @@ export default function Footer() {
       <div className="pointer-events-none absolute bottom-0 left-1/2 -translate-x-1/2 h-96 w-[700px] rounded-full bg-brand-600/5 dark:bg-electric-600/10 blur-[120px]" />
 
       <div className="container-x py-14 lg:py-16 relative">
-        <div className="grid gap-10 lg:grid-cols-12">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           {/* Brand & Owner */}
-          <div className="lg:col-span-5 space-y-4">
+          <div className="min-w-0 lg:col-span-5 space-y-4">
             <Link to="/" className="inline-flex">
               <Logo size="lg" />
             </Link>
@@ -63,7 +63,7 @@ export default function Footer() {
           </div>
 
           {/* Quick Menus */}
-          <div className="lg:col-span-3">
+          <div className="min-w-0 lg:col-span-3">
             <p className="font-heading text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-white">
               मुख्य मेनू
             </p>
@@ -82,7 +82,7 @@ export default function Footer() {
           </div>
 
           {/* Key Services Summary */}
-          <div className="lg:col-span-4">
+          <div className="min-w-0 lg:col-span-4">
             <div className="rounded-2xl border border-slate-200/80 bg-slate-50/90 p-5 dark:border-white/10 dark:bg-white/[0.03] space-y-3">
               <div className="flex items-center gap-3">
                 <img
